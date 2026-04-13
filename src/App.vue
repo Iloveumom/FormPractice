@@ -99,6 +99,7 @@ const isDisabled = computed(() => {
 </script>
 
 <template>
+  {{isDisabled}}
   <div class="max-w-md mx-auto p-6 mt-10 bg-white shadow-lg rounded-lg">
 
     <h2 class="text-2xl font-bold mb-4 text-center">Register</h2>
